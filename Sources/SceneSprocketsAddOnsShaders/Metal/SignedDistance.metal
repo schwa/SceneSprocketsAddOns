@@ -238,6 +238,7 @@ namespace SignedDistance {
         PBR::Fragment surface;
         surface.position = in.position;
         surface.worldPosition = world;
+        surface.objectPosition = world;
         surface.normal = normal;
         surface.tangent = float4(0);
         surface.texCoord0 = float2(0);
