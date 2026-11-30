@@ -1,5 +1,5 @@
 {
-  "originHash" : "52b0f9eb893c3d10e1f9253b968cc0e7d55def3981c411aa9642e63f9e689e03",
+  "originHash" : "8112875a182361045123e71ab661b8fe770085350c4f84fe12d64e9b9ee94692",
   "pins" : [
     {
       "identity" : "basisuniversalmetal",
@@ -42,8 +42,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/schwa/MetalCompilerPlugin",
       "state" : {
-        "revision" : "4ad74195623b0bc11662eb3c6f0495e119521a0d",
-        "version" : "0.4.1"
+        "revision" : "59c1aaf1dfa3183988decd9b9e49686f5d1c36c1",
+        "version" : "0.4.2"
       }
     },
     {
@@ -51,8 +51,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/schwa/MetalSprockets",
       "state" : {
-        "revision" : "1c9a73700ce717a66c6108ceb322bc7bbef87ae1",
-        "version" : "0.3.9"
+        "revision" : "58d163a47f61720ee07b6ad6430364894400da81",
+        "version" : "0.4.1"
       }
     },
     {
@@ -60,8 +60,17 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/schwa/MetalSprocketsAddOns",
       "state" : {
-        "revision" : "2afe2f0cdc8de8ac0dceb29dc971256ec5cd6097",
-        "version" : "0.3.2"
+        "revision" : "050f1b36ade77d13dd1b457a1894ee3bf823625d",
+        "version" : "0.4.0"
+      }
+    },
+    {
+      "identity" : "metalsprocketsmaterialx",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/schwa/MetalSprocketsMaterialX",
+      "state" : {
+        "revision" : "c43eece4e9d9278abc4d9ed3838beb040be79717",
+        "version" : "0.1.0"
       }
     },
     {
@@ -69,8 +78,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/schwa/MetalSprocketsParticles",
       "state" : {
-        "revision" : "bf71cbace0a71a66270c68c439a84714ec703ee7",
-        "version" : "0.1.0"
+        "revision" : "7e5280520f7ee9c7b0f7868a4019cade884435ca",
+        "version" : "0.2.0"
       }
     },
     {
@@ -88,7 +97,7 @@
       "location" : "https://github.com/schwa/SceneSprockets",
       "state" : {
         "branch" : "main",
-        "revision" : "86c9d67e8135b2c1ca39ed99a726066293e39e5b"
+        "revision" : "f3f5d79818ae52f1c8cf0cd4d4ff5c4e2b75a87b"
       }
     },
     {
@@ -112,7 +121,7 @@
     {
       "identity" : "swift-argument-parser",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/apple/swift-argument-parser",
+      "location" : "https://github.com/apple/swift-argument-parser.git",
       "state" : {
         "revision" : "6a52f3251125d74daf04fcbd5e6f08a75d074382",
         "version" : "1.8.2"
@@ -132,8 +141,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-collections.git",
       "state" : {
-        "revision" : "88754449ab766a739610b660e117762115fabc9c",
-        "version" : "1.7.6"
+        "revision" : "1fafba0208bc3daf47ecd707fc41d2f40c4337e7",
+        "version" : "1.7.7"
       }
     },
     {
@@ -177,8 +186,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/schwa/SwiftECS",
       "state" : {
-        "revision" : "e22b81a287363fc0a92d05088840e4db0961ded2",
-        "version" : "0.1.2"
+        "revision" : "514dd5e65530fc1461ef870b377d0238cb6b89db",
+        "version" : "0.2.0"
       }
     },
     {
